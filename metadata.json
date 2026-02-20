@@ -1,0 +1,7 @@
+{
+  "name": "JJ Audio - Premium Event Solutions",
+  "description": "High-end sound, LED, lighting, and staging solutions for Uganda's most iconic events.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
